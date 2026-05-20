@@ -1,0 +1,3 @@
+import StatCard from '../../components/ui/StatCard';
+import { UsageAreaChart, RevenueBarChart, ToolPieChart } from '../../components/charts/Charts';
+export default function Usage(){return <div className="space-y-8"><span className="badge">Usage Analytics</span><h2 className="text-4xl font-black">Track AI usage, words, and growth</h2><div className="grid gap-5 md:grid-cols-4"><StatCard title="Monthly Limit" value="50K" icon="Gauge"/><StatCard title="Words Used" value="12.4K" icon="FileText"/><StatCard title="Saved Items" value="28" icon="Bookmark"/><StatCard title="Favorite Tools" value="5" icon="Star"/></div><div className="grid gap-6 xl:grid-cols-2"><UsageAreaChart/><RevenueBarChart/></div><ToolPieChart/></div>}

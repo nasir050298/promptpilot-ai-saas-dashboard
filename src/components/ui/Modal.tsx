@@ -1,0 +1,2 @@
+import { X } from 'lucide-react';
+export default function Modal({ open, onClose, title, children }: any) { if(!open) return null; return <div className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-4"><div className="card w-full max-w-2xl p-6"><div className="mb-5 flex items-center justify-between"><h3 className="text-2xl font-black">{title}</h3><button onClick={onClose}><X/></button></div>{children}</div></div> }

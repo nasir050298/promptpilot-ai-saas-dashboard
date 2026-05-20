@@ -1,0 +1,1 @@
+export default function Tabs({ tabs, active, setActive }: {tabs:string[]; active:string; setActive:(t:string)=>void}) { return <div className="flex flex-wrap gap-2">{tabs.map(t=><button key={t} onClick={()=>setActive(t)} className={`rounded-full px-4 py-2 text-sm font-bold ${active===t?'bg-teal-500 text-white':'bg-slate-100 dark:bg-slate-800'}`}>{t}</button>)}</div> }

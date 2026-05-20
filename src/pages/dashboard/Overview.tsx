@@ -1,0 +1,4 @@
+import StatCard from '../../components/ui/StatCard';
+import { UsageAreaChart, ToolPieChart } from '../../components/charts/Charts';
+import { useAppStore } from '../../store/appStore';
+export default function Overview(){const credits=useAppStore(s=>s.creditsUsed); return <div className="space-y-8"><div><span className="badge">Overview</span><h2 className="mt-3 text-4xl font-black">Welcome back to your AI workspace</h2></div><div className="grid gap-5 md:grid-cols-4"><StatCard title="Credits Used" value={`${credits}/1000`} icon="Zap" trend="+12% this week"/><StatCard title="Generations" value="42" icon="Sparkles"/><StatCard title="Documents" value="18" icon="Files"/><StatCard title="Time Saved" value="6.5h" icon="Clock"/></div><div className="grid gap-6 xl:grid-cols-3"><div className="xl:col-span-2"><UsageAreaChart/></div><ToolPieChart/></div></div>}
